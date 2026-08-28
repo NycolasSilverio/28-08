@@ -1,0 +1,92 @@
+body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .controle-torre {
+            background: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #ffcc00;
+            margin-bottom: 25px;
+            box-shadow: 0 0 15px rgba(255, 204, 0, 0.2);
+            text-align: center;
+        }
+        input {
+            padding: 10px;
+            margin: 5px;
+            border: none;
+            border-radius: 4px;
+            background: #2c2c2c;
+            color: #fff;
+            text-transform: uppercase;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #ffcc00;
+            color: #000;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover { background-color: #e6b800; }
+        
+        /* Container do Painel e Tabela */
+        #telaPainel {
+            width: 100%;
+            max-width: 850px;
+        }
+
+        .sem-voos {
+            text-align: center;
+            color: #888;
+            font-style: italic;
+        }
+
+        /* Estilização da Tabela de Histórico */
+        .tabela-voos {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #181818;
+            border: 1px solid #333;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        .tabela-voos th, .tabela-voos td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #2a2a2a;
+        }
+
+        .tabela-voos th {
+            background-color: #222;
+            color: #ffcc00;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+        }
+
+        .tabela-voos tr:hover {
+            background-color: #252525;
+        }
+
+        .codigo-voo {
+            color: #00ff00;
+            font-weight: bold;
+            text-shadow: 0 0 5px rgba(0, 255, 0, 0.4);
+        }
+
+        .status-badge {
+            background-color: rgba(0, 255, 0, 0.1);
+            color: #00ff00;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            border: 1px solid #00ff00;
+        }
